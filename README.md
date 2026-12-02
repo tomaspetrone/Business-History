@@ -16,3 +16,4 @@ Notes for tech
   static HTML, plus schema.org JSON-LD, sitemap.xml and robots.txt). This is the planned next step.
 - Check external links in data.js (links, announcements) after any change on the Taylor & Francis site.
 - Contact and email addresses in data.js are written as "name [at] domain" on purpose to limit spam.
+# Business-History
